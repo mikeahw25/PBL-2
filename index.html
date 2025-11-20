@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<!--
+    CardinalBooks.com - The Web 1.0 Experience
+    A Fictional Online Bookstore - Homepage (index.html)
+    Created using classic HTML layout techniques (tables!).
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CardinalBooks - Your Online Source for Literary Treasures</title>
+    <!-- Basic Web 1.0 Styling (No External CSS/Tailwind) -->
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace; /* Classic monospace feel */
+            background-color: #C0C0C0; /* Standard gray background */
+            color: #000000;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        table {
+            border: 1px solid #000000;
+            background-color: #FFFFFF;
+        }
+        .main-container {
+            width: 760px; /* Fixed width for classic desktop viewing */
+            margin: 20px auto;
+            padding: 10px;
+        }
+        .header-banner {
+            background-color: #000080; /* Navy Blue */
+            color: #FFFFFF;
+            padding: 15px;
+            border-bottom: 3px solid #FF0000; /* Red underline for contrast */
+        }
+        .header-banner h1 {
+            margin: 0;
+            font-size: 28px;
+            text-transform: uppercase;
+        }
+        .nav-link a {
+            color: #0000FF; /* Classic blue link color */
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0 15px;
+            border-right: 1px solid #000000;
+        }
+        .nav-link a:last-child {
+            border-right: none;
+        }
+        .content-box {
+            border: 2px groove #C0C0C0; /* Groovy border effect */
+            padding: 15px;
+            margin-top: 15px;
+            text-align: left;
+        }
+        .scroll-text {
+            border: 1px dashed #000000;
+            padding: 5px;
+            margin-bottom: 10px;
+            background-color: #FFFFCC; /* Pale yellow marquee background */
+        }
+        .new-item {
+            color: #FF0000; /* Red for emphasis */
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Main Page Container (Fixed Width) -->
+<div class="main-container">
+
+    <!-- Header Banner -->
+    <div class="header-banner">
+        <h1>Welcome to CardinalBooks.com</h1>
+        <p>Your Portal to Digital Reading Since 1997!</p>
+    </div>
+
+    <!-- Navigation Bar (Using a 1-row table for layout) -->
+    <table width="100%" cellspacing="0" cellpadding="5" border="0" style="margin-top: 10px;">
+        <tr>
+            <td class="nav-link"><a href="index.html">HOME</a></td>
+            <td class="nav-link"><a href="about.html">ABOUT US</a></td>
+            <td class="nav-link"><a href="contact.html">CONTACT</a></td>
+            <td class="nav-link"><a href="faq.html">F.A.Q.</a></td>
+        </tr>
+    </table>
+
+    <!-- Main Content Layout (Using a 2-column table) -->
+    <table width="100%" cellspacing="0" cellpadding="10" border="1" style="margin-top: 10px;">
+        <tr>
+            <!-- Left Column (Featured Content) - 70% width -->
+            <td width="70%" valign="top">
+                
+                <div class="content-box">
+                    <h2 style="color: #800000; margin-top: 0;">&gt;&gt; Featured Literary Find! &lt;&lt;</h2>
+                    
+                    <!-- Marquee for a classic Web 1.0 touch -->
+                    <div class="scroll-text">
+                        <marquee behavior="scroll" direction="left" scrollamount="4">
+                            *** SPECIAL ANNOUNCEMENT! NEW SCI-FI TITLES ADDED HOURLY! CLICK NOW! ***
+                        </marquee>
+                    </div>
+
+                    <img src="https://placehold.co/150x200/cccccc/000000?text=BOOK+COVER" alt="Featured Book Cover" style="float: left; margin-right: 15px; border: 2px solid #000000;">
+                    
+                    <h3 style="margin-top: 0;">The Digital Alchemist: A Tale of Code and Clay</h3>
+                    <p>By J.R. 'Bitstream' Tolkien</p>
+                    <p>Read the book everyone is talking about! This epic fantasy adventure, now in its third digital printing, explores a world where magic is powered by binary code and mythical creatures log in every morning.</p>
+                    <p class="new-item">Limited Time Offer: $9.99 (Downloadable .TXT Format)</p>
+                    <p style="clear: both; text-align: right;"><a href="order.html" style="color: #CC0000; font-style: italic;">[ Order Now ]</a></p>
+                </div>
+
+                <div class="content-box">
+                    <h2 style="color: #800000; margin-top: 0;">Recent Site Updates (Ver. 1.1)</h2>
+                    <ul style="padding-left: 20px;">
+                        <li>(11/20/2025) <span class="new-item">NEW!</span> Implemented a faster, more robust 'Contact' form (requires Netscape 4.0 or higher).</li>
+                        <li>(11/15/2025) Updated our 'About Us' page with fresh photos of the warehouse server rack!</li>
+                        <li>(11/01/2025) Fixed broken link on the 'Science' category index. Sorry!</li>
+                    </ul>
+                </div>
+
+            </td>
+
+            <!-- Right Column (Sidebar/Links) - 30% width -->
+            <td width="30%" valign="top" bgcolor="#EEEEEE">
+                <div class="content-box" style="border: none; background-color: #EEEEEE; padding: 0;">
+                    <h3 style="color: #000080; margin-top: 0; border-bottom: 1px solid #000080;">Book Categories</h3>
+                    <ul style="list-style: square; padding-left: 20px; text-align: left;">
+                        <li><a href="cat_scifi.html">Science Fiction</a></li>
+                        <li><a href="cat_fantasy.html">Epic Fantasy</a></li>
+                        <li><a href="cat_history.html">Vintage History</a></li>
+                        <li><a href="cat_tech.html">Computing & Tech</a></li>
+                        <li><a href="cat_poetry.html">Classic Poetry</a></li>
+                        <li><a href="cat_new.html" class="new-item">Browse All (2500+ Titles!)</a></li>
+                    </ul>
+                </div>
+
+                <div class="content-box" style="border: none; background-color: #EEEEEE; padding: 0; margin-top: 20px;">
+                    <h3 style="color: #000080; margin-top: 0; border-bottom: 1px solid #000080;">Quick Links</h3>
+                    <p>
+                        <a href="mailto:webmaster@cardinalbooks.com">EMAIL THE WEBMASTER!</a><br>
+                        <a href="guestbook.html">Sign our Guestbook</a>
+                    </p>
+                    <!-- Classic Web 1.0 Site Counter Placeholder -->
+                    <p style="margin-top: 20px; font-size: 10px; color: #888;">
+                        <img src="https://placehold.co/88x31/000000/FFFFFF?text=SITE+COUNTER" alt="Site Counter" style="border: 1px solid #FF0000;"><br>
+                        You are Visitor # 173
+                    </p>
+                </div>
+
+            </td>
+        </tr>
+    </table>
+
+    <!-- Footer -->
+    <p style="font-size: 10px; margin-top: 20px; border-top: 1px dashed #000000; padding-top: 5px;">
+        &copy; 1997-2025 CardinalBooks.com. All Rights Reserved.<br>
+        Optimized for 800x600 resolution. Best viewed with Netscape Navigator or Internet Explorer 4.0.
+    </p>
+
+</div>
+
+</body>
+</html>
